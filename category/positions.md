@@ -8,6 +8,22 @@ title: Job positions
 <h3 class="section-title underline">New positions</h3>  
 
 <p align="justify">
+A <b>PhD position</b> is available at the University of Southampton, for <b>UK applicants</b> only.
+On this fully funded position, the successful candidate will use sedimentary ancient DNA, diatoms, chironomids, and geochemistry to understand the effects of Arctic warming on lake-nutrient interactions.
+<p align="justify">
+Arctic warming is leading to greening on land, but it may not necessarily increase productivity: indeed, large scale nutrient depletion has been observed across many Fennoscandian Arctic mountain and northern boreal lakes.
+Continued nutrient depletion could constrain aquatic productivity, restructuring freshwater communities and alter ecosystem functioning.
+This project aims to use biological proxies to reconstruct lake nutrient levels, past lake ecosystem structure and functional responses to terrestrial vegetation expansion.
+By connecting terrestrial greening, nutrient dynamics and freshwater community change, this project will address a contemporary challenge: does sustained Arctic warming reduce nutrient supply to lakes and drive persistent ecological change?
+<p align="justify">
+The deadline for application is <b>7 January 2027</b>; please contact the supervisory team: Dr. <a href="mailto:y-t.huang@soton.ac.uk">Doreen Huang</a>, Prof. <a href="mailto:p.g.langdon@soton.ac.uk">Pete Langdon</a>, Dr. <a href="mailto:m.de-novaes-nascimento@soton.ac.uk">Majoi Nascimento</a>, and Dr. <a href="mailto:r.e.walton@soton.ac.uk">Richard Walton</a>.
+</p>
+
+<br>
+<br>
+<br>
+
+<p align="justify">
 A <a href="https://creaf.factorial.com/job_posting/predoctoral-researcher-for-sea-to-summit-project-ref-26-059-iv00253-328432"><b>PhD position in Palaeoecology and Genomics</b></a> is available at <a href="https://www.creaf.cat/en">CREAF/Universitat Autònoma de Barcelona</a> (UAB).
 This position is part of the SEA-TO-SUMMIT project to integrate palaeoecology, phylogenetic diversity and genomics across elevational gradients in Macaronesia.
 <p align="justify">
