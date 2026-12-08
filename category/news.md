@@ -8,7 +8,7 @@ title: Newsletters
 </div>
 <div class="intro">
 <p>
-<a href="https://sedadna.github.io/category/news/26-12.html" target="_blank"><b>December 2026</b></a>
+<a href="https://sedadna.github.io/category/news/26-12.html" target="_blank"><b>December 2026</b></a> - 
 <a href="https://sedadna.github.io/category/news/26-11.html" target="_blank">November 2026</a> -
 <a href="https://sedadna.github.io/category/news/26-10.html" target="_blank">October 2026</a> -
 <a href="https://sedadna.github.io/category/news/26-09.html" target="_blank">September 2026</a> -
