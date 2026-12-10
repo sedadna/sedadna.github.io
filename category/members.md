@@ -34,7 +34,13 @@ title: Members
 <p>Linda Armbrecht</p>
 <p>University of Tasmania, Australia</p>
 </div>
-	
+
+<div class ="member">
+<div class="square"><a href="https://www.researchgate.net/profile/Elena-Banos-3?ev=hdr_xprf" target="_blank"><img src="{{ "/category/members/Elena_Banos.jpeg" | relative_url }}" alt="Avatar" /></a></div>
+<p>Elena Baños</p>
+<p>CEAB-CSIC, Blanes, Spain</p>
+</div>
+
 <div class ="member">
 <div class="square"><a href="https://www.senckenberg.de/en/institutes/sbik-f/functional-environmental-genomics/" target="_blank"><img src="{{ "/category/members/Mikki.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Miklós Bálint</p>
@@ -82,6 +88,18 @@ title: Members
 <p>Michelle Cheng</p>
 <p>McGill University, Montreal, Canada</p>
 </div>	
+
+<div class ="member">
+<div class="square"><a href="https://lmge.uca.fr/annuaire/lea-combes" target="_blank"><img src="{{ "/category/members/Lea_Combes.jpeg" | relative_url }}" alt="Avatar" /></a></div>
+<p>Léa Combes</p>
+<p>Campus Universitaire des Cézeaux, Aubière, France</p>
+</div>
+
+<div class ="member">
+<div class="square"><a href="https://researchers.adelaide.edu.au/profile/theresa.cole" target="_blank"><img src="{{ "/category/members/Theresa_Cole.JPEG" | relative_url }}" alt="Avatar" /></a></div>
+<p>Theresa Cole</p>
+<p>Adelaide University, Adelaide, Australia</p>
+</div>
 
 <div class ="member">
 <div class="square"><a href="https://staffportal.curtin.edu.au/staff/profile/view/Marco.Coolen/" target="_blank"><img src="{{ "/assets/board-members/Marco.jpg" | relative_url }}" alt="Avatar" /></a></div>
@@ -172,6 +190,12 @@ title: Members
 <div class="square"><a href="http://martinez-garcia-science.weebly.com/" target="_blank"><img src="{{ "/category/members/Manuel_Martinez_Garcia.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Manuel Martinez Garcia</p>
 <p>Universidad de Alicante, Spain</p>
+</div>
+
+<div class ="member">
+<div class="square"><a href="" target="_blank"><img src="{{ "/category/members/Isabella_Gargano.jpeg" | relative_url }}" alt="Avatar" /></a></div>
+<p>Isabella Gargano</p>
+<p>Globe Institute, Copenhagen, Denmark</p>
 </div>
 
 <div class ="member">
