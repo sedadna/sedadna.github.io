@@ -13,7 +13,7 @@ The position is for a highly qualified and collaborative scientist with expertis
 Tasks in this position will include organising and analysing large metagenomic (microbial and eukaryotic) and geochemical datasets; and analysis and modelling of modern and ancient microbial diversity and networks, to 
 elucidate their biogeochemical role and metabolic function.
 This postdoctoral fellowship is for a period of 2 years and funded by the Kempe Foundation.
-
+<p align="justify">
 Applications will be considered until <b>5 January 2027</b>, and will remain open until filled.
 Qualification requirements and further details about the position can be found be writing to Dr. <a href="mailto:alexandra.rouillard@umu.se">Alexandra Rouillard</a>.
 </p>
@@ -24,12 +24,12 @@ Qualification requirements and further details about the position can be found b
 <p align="justify">
 A <b>PhD position</b> is available at the University of Southampton, for <b>UK applicants</b> only.
 On this fully funded position, the successful candidate will use sedimentary ancient DNA, diatoms, chironomids, and geochemistry to understand the effects of Arctic warming on lake-nutrient interactions.
-
+<p align="justify">
 Arctic warming is leading to greening on land, but it may not necessarily increase productivity: indeed, large scale nutrient depletion has been observed across many Fennoscandian Arctic mountain and northern boreal lakes.
 Continued nutrient depletion could constrain aquatic productivity, restructuring freshwater communities and alter ecosystem functioning.
 This project aims to use biological proxies to reconstruct lake nutrient levels, past lake ecosystem structure and functional responses to terrestrial vegetation expansion.
 By connecting terrestrial greening, nutrient dynamics and freshwater community change, this project will address a contemporary challenge: does sustained Arctic warming reduce nutrient supply to lakes and drive persistent ecological change?
-
+<p align="justify">
 The deadline for application is <b>7 January 2027</b>; please contact the supervisory team: Dr. <a href="mailto:y-t.huang@soton.ac.uk">Doreen Huang</a>, Prof. <a href="mailto:p.g.langdon@soton.ac.uk">Pete Langdon</a>, Dr. <a href="mailto:m.de-novaes-nascimento@soton.ac.uk">Majoi Nascimento</a>, and Dr. <a href="mailto:r.e.walton@soton.ac.uk">Richard Walton</a>.
 </p>
 
@@ -38,12 +38,12 @@ The deadline for application is <b>7 January 2027</b>; please contact the superv
 
 <p align="justify">
 The <a href="https://www.trishaspanbauer.com/about-1" target="_blank">Spanbauer Lab</a> at the University of Kentucky is recruiting on a <a href="https://www.trishaspanbauer.com/_files/ugd/8b9096_b141c2fd4e8b4591923ffe23bbdf05ee.pdf" target="_blank"><b>PhD position</b></a> to conduct research focused on paleoenvironmental reconstructions of aquatic ecosystems in the tropics and subtropics.
-
+<p align="justify">
 Research in the Spanbauer Lab examines how aquatic biodiversity and ecosystem function are impacted by global environmental change across a range of time scales.
 The successful candidate will develop datasets using a combination of ancient and modern environmental DNA combined with other biological and/or chemical proxies recovered from aquatic sediments.
 Other duties will include processing large datasets, mentoring undergraduate students, preparing manuscripts for publication, and delivering presentations at scientific meetings.
 The start date is August 2027.
-
+<p align="justify">
 <a href="https://ees.as.uky.edu/graduate-program " target="_blank">Graduate admission requirements</a> at the Department of Earth & Environmental Sciences at the University of Kentucky include a M.Ss. in geology, ecology, or a related field.
 Ideally, applicants should have a background and/or familiarity with limnogeology and molecular biology or a demonstrated enthusiasm to immerse themselves in these areas.
 Please send to <a href="mailto:trisha.spanbauer@uky.edu">Trisha Spanbauer</a> a single PDF that includes a cover letter detailing your interests and your relevant background experience, a CV, names and contact information for three references with the subject line ‘2027 Lab Recruitment’.
