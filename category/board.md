@@ -199,7 +199,7 @@ Title: Our board
 
 <div class="avatar">
   
-div class ="member">
+<div class ="member">
 <div class="square"><a href="https://jessicablois.com/" target="_blank"><img src="{{ "/assets/members/Jessica_Blois.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Jessica Blois</p>
 <p>University of California Merced, USA</p>
