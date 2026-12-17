@@ -206,7 +206,7 @@ Title: Our board
 </div>
 
 <div class ="member">
-<div class="square"><a href="https://staffportal.curtin.edu.au/staff/profile/view/Marco.Coolen/" target="_blank"><img src="{{ "/category/members/Marco.jpg" | relative_url }}" alt="Avatar" /></a></div>
+<div class="square"><a href="https://staffportal.curtin.edu.au/staff/profile/view/Marco.Coolen/" target="_blank"><img src="{{ "/category/members/Marco_Coolen.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Marco Coolen</p>
 <p>WA-OIGC, Curtin University, Australia</p>
 </div>
@@ -262,7 +262,7 @@ Title: Our board
 </div>
 
 <div class ="member">
-<div class="square"><a href="https://www.researchgate.net/profile/Kuldeep-More" target="_blank"><img src="{{ "/category/board-members/Kuldeep.jpg" | relative_url }}" alt="Avatar" /></a></div>
+<div class="square"><a href="https://www.researchgate.net/profile/Kuldeep-More" target="_blank"><img src="{{ "/category/board-members/Kuldeep_More.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Kuldeep More</p> 
 <p>University at Buffalo</p>
 <p>New York, USA</p>  
