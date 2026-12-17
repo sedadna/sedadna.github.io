@@ -262,7 +262,7 @@ Title: Our board
 </div>
 
 <div class ="member">
-<div class="square"><a href="https://www.researchgate.net/profile/Kuldeep-More" target="_blank"><img src="{{ "/category/board-members/Kuldeep_More.jpg" | relative_url }}" alt="Avatar" /></a></div>
+<div class="square"><a href="https://www.researchgate.net/profile/Kuldeep-More" target="_blank"><img src="{{ "/category/members/Kuldeep_More.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Kuldeep More</p> 
 <p>University at Buffalo</p>
 <p>New York, USA</p>  
