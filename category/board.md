@@ -24,6 +24,13 @@ Title: Our board
 </div>
 
 <div class ="member">
+<div class="square"><a href="https://www.researchgate.net/profile/Alois-Reveret" target="_blank"><img src="{{ "/category/members/Alois_Reveret.jpg" | relative_url }}" alt="Avatar" /></a></div>
+<p>Aloïs Revéret </p>
+<p>UiT</p>
+<p>Tromsø, Norway</p> 
+</div>  
+
+<div class ="member">
 <div class="square"><a href="https://www.researchgate.net/profile/Scarlett-Zetter" target="_blank"><img src="{{ "/category/members/Scarlett_Zetter.jpg" | relative_url }}" alt="Avatar" /></a></div>
 <p>Scarlett Zetter</p>
 <p>Uni of Southampton</p>
@@ -299,13 +306,6 @@ Title: Our board
 <p>Frances Pick</p>
 <p>University of Ottawa, Canada</p>
 </div>    
-
-<div class ="member">
-<div class="square"><a href="https://www.researchgate.net/profile/Alois-Reveret" target="_blank"><img src="{{ "/category/members/Alois_Reveret.jpg" | relative_url }}" alt="Avatar" /></a></div>
-<p>Aloïs Revéret </p>
-<p>UiT</p>
-<p>Tromsø, Norway</p> 
-</div>  
 
 <div class ="member">
 <div class="square"><a href="https://pgl.soe.ucsc.edu" target="_blank"><img src="{{ "/category/members/Beth_Shapiro.jpg" | relative_url }}" alt="Avatar" /></a></div>
