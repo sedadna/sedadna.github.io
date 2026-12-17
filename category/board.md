@@ -36,7 +36,7 @@ Title: Our board
 
 <div class="section chair committee">
 <h3 class="section-title underline">The chair committee</h3>  
-<p>The chair committee work together with the coordinator and organizing board to make the society alive and useful for all.</p>
+<p>The chair committee work together with the coordinator to make the society alive and useful for all.</p>
 </div>
 
 <div class="avatar">
