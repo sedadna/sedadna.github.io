@@ -8,7 +8,7 @@ title: Job positions
 <h3 class="section-title underline">New positions</h3>  
 
 <p align="justify">
-A <b>postdoctoral fellowship position</b> is available at the <a href="https://www.umu.se/en/umea-marine-sciences-centre" target="_blank">Umeå Marine Sciences Centre (UMSC)</a>, Umeå University, Sweden.
+A <a href="https://www.umu.se/en/umea-marine-sciences-centre/marine-research/open-positions/" target="_blank"><b>postdoctoral fellowship position</b></a> is available at the <a href="https://www.umu.se/en/umea-marine-sciences-centre" target="_blank">Umeå Marine Sciences Centre (UMSC)</a>, Umeå University, Sweden.
 The position is for a highly qualified and collaborative scientist with expertise in bioinformatics to lead ancient environmental DNA research on Arctic microbial biogeochemical dynamics with a particular focus on methane from shotgun metagenomics datasets.
 Tasks in this position will include organising and analysing large metagenomic (microbial and eukaryotic) and geochemical datasets; and analysis and modelling of modern and ancient microbial diversity and networks, to 
 elucidate their biogeochemical role and metabolic function.
